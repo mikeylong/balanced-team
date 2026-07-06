@@ -80,7 +80,7 @@ The final handoff should include:
 
 ## Example
 
-User: `Use $balanced-team to add CSV export to the dashboard.`
+User: `Use the balanced-team skill to add CSV export to the dashboard.`
 
 Expected response shape:
 
