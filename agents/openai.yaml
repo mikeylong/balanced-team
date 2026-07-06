@@ -1,0 +1,4 @@
+interface:
+  display_name: "Balanced Team"
+  short_description: "Plan, implement, and review execution work with a balanced team"
+  default_prompt: "Use $balanced-team to recruit and coordinate a balanced team for this execution task, then plan, implement, and run up to two review/fix loops."
